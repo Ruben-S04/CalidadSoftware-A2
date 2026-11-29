@@ -1,0 +1,22 @@
+# Dependencias
+node_modules/
+
+# Archivos temporales de Stryker
+.stryker-tmp/
+
+# Reportes de cobertura generados
+coverage/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Archivos de registro
+*.log
+
+# Base de datos local
+db.sqlite
+db.sqlite-journal
+db.sqlite-wal
+db.sqlite-shm
