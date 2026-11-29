@@ -29,4 +29,5 @@ jobs:
 
       #Ejecutamos las pruebas con Jest
       - name: Ejecutar Jest
+        if: ${{ success() || failure() }}
         run: npm test
