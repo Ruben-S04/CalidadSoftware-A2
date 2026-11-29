@@ -164,3 +164,129 @@ npx stryker run
 ```
 
 Eso generará un reporte en el archivo `reports/mutation.html` que pueden abrir con cualquier navegador.
+
+---
+
+## Asignación A2 - Mutación, análisis y pipeline
+
+### Versiones utilizadas
+
+- Node.js: 22.16.0 (LTS)
+- npm: 10.9.2
+
+### Instalación de dependencias
+
+```bash
+npm ci
+```
+
+### Ejecución de pruebas
+
+Ejecutar todas las pruebas:
+
+```bash
+npm test
+```
+
+Consultar la cobertura:
+
+```bash
+npm run test:coverage
+```
+
+### Análisis estático
+
+```bash
+npm run lint
+```
+
+### Pruebas de mutación
+
+Se seleccionó el servicio `services/cartService.js` para las pruebas de mutación. Se utilizó la misma configuración de Stryker en todas las ejecuciones.
+
+```bash
+npx stryker run
+```
+
+El reporte generado se encuentra en `reports/mutation/mutation.html`.
+
+Los reportes de cada ejecución se conservaron en las siguientes rutas:
+
+| Ejecución | Mutation Score | Reporte |
+| --- | --- | --- |
+| Línea base A1 | 74.24 % | reports/mutation/baseline/mutation.html |
+| Pruebas propias mejoradas | 80.30 % | reports/mutation/improved/mutation.html |
+| IA original | 100 % | reports/mutation/ia-original/mutation.html |
+| IA revisada | 100 % | reports/mutation/ia-revisada/mutation.html |
+
+### Ejecución independiente de las suites
+
+Las tres versiones de las pruebas del carrito se guardaron en la carpeta `suites`. Para ejecutar cada versión, se debe copiar el archivo correspondiente a la carpeta de pruebas.
+
+#### Pruebas propias mejoradas
+
+```bash
+node -e "require('fs').copyFileSync('suites/propia/cartService.test.js.txt','tests/services/cartService.test.js')"
+npm test
+npx stryker run
+```
+
+#### Pruebas generadas por IA sin modificaciones
+
+```bash
+node -e "require('fs').copyFileSync('suites/ia-original/cartService.test.js.txt','tests/services/cartService.test.js')"
+npm test
+npx stryker run
+```
+
+#### Pruebas generadas por IA después de la revisión
+
+```bash
+node -e "require('fs').copyFileSync('suites/ia-revisada/cartService.test.js.txt','tests/services/cartService.test.js')"
+npm test
+npx stryker run
+```
+
+Después de realizar las comparaciones, se debe dejar activa la versión de IA revisada, que corresponde a la versión final de las pruebas del carrito.
+
+Cada ejecución de Stryker sobrescribe el reporte principal, pero no modifica los reportes guardados en las carpetas de evidencias.
+
+### Pruebas basadas en propiedades
+
+Se generaron 100 combinaciones de datos para verificar el método `getProductsByCategories()` del servicio `productService.js`.
+
+```bash
+npm test -- --runTestsByPath tests/services/productService.property.test.js
+```
+
+Resultado: 100 pruebas exitosas y ninguna fallida.
+
+Evidencias:
+
+- `tests/services/productService.property.test.js`
+- `reports/property/resultados.txt`
+
+### Integración continua
+
+El pipeline se encuentra en `.github/workflows/ci.yml` y se ejecuta automáticamente en cada push o Pull Request.
+
+El pipeline instala las dependencias y ejecuta ESLint y Jest. Si alguna de estas validaciones falla, el pipeline también falla.
+
+Se creó la rama `prueba-eslint` para comprobar el funcionamiento de ESLint mediante cuatro errores intencionales correspondientes a las reglas `no-unused-vars` y `no-undef`.
+
+El Pull Request se mantiene sin integrar a la rama principal:
+
+https://github.com/Ruben-S04/CalidadSoftware-A2/pull/1
+
+### Resultado final de las pruebas
+
+| Indicador | Resultado |
+| --- | --- |
+| Suites exitosas | 6 de 6 |
+| Pruebas exitosas | 142 de 142 |
+| Pruebas fallidas | 0 |
+| Mutation Score de la suite final del carrito | 100 % |
+
+### Nota para usuarios de Windows
+
+Si PowerShell bloquea la ejecución de los comandos de npm o npx, se pueden utilizar `npm.cmd` y `npx.cmd` en su lugar.

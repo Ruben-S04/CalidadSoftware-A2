@@ -1,0 +1,113 @@
+
+> ecommerce-app@1.0.0 test
+> jest --runTestsByPath tests/services/productService.property.test.js --no-color
+
+PASS tests/services/productService.property.test.js
+  ProductService - Pruebas de propiedades
+    √ Consultar productos con datos generados 0 (3 ms)
+    √ Consultar productos con datos generados 1
+    √ Consultar productos con datos generados 2 (1 ms)
+    √ Consultar productos con datos generados 3
+    √ Consultar productos con datos generados 4 (1 ms)
+    √ Consultar productos con datos generados 5
+    √ Consultar productos con datos generados 6
+    √ Consultar productos con datos generados 7
+    √ Consultar productos con datos generados 8 (1 ms)
+    √ Consultar productos con datos generados 9
+    √ Consultar productos con datos generados 10 (1 ms)
+    √ Consultar productos con datos generados 11
+    √ Consultar productos con datos generados 12 (1 ms)
+    √ Consultar productos con datos generados 13 (2 ms)
+    √ Consultar productos con datos generados 14
+    √ Consultar productos con datos generados 15 (1 ms)
+    √ Consultar productos con datos generados 16
+    √ Consultar productos con datos generados 17
+    √ Consultar productos con datos generados 18
+    √ Consultar productos con datos generados 19 (1 ms)
+    √ Consultar productos con datos generados 20
+    √ Consultar productos con datos generados 21
+    √ Consultar productos con datos generados 22 (1 ms)
+    √ Consultar productos con datos generados 23
+    √ Consultar productos con datos generados 24
+    √ Consultar productos con datos generados 25
+    √ Consultar productos con datos generados 26
+    √ Consultar productos con datos generados 27
+    √ Consultar productos con datos generados 28 (1 ms)
+    √ Consultar productos con datos generados 29
+    √ Consultar productos con datos generados 30
+    √ Consultar productos con datos generados 31 (1 ms)
+    √ Consultar productos con datos generados 32
+    √ Consultar productos con datos generados 33
+    √ Consultar productos con datos generados 34
+    √ Consultar productos con datos generados 35
+    √ Consultar productos con datos generados 36
+    √ Consultar productos con datos generados 37
+    √ Consultar productos con datos generados 38
+    √ Consultar productos con datos generados 39
+    √ Consultar productos con datos generados 40
+    √ Consultar productos con datos generados 41
+    √ Consultar productos con datos generados 42
+    √ Consultar productos con datos generados 43
+    √ Consultar productos con datos generados 44
+    √ Consultar productos con datos generados 45
+    √ Consultar productos con datos generados 46
+    √ Consultar productos con datos generados 47
+    √ Consultar productos con datos generados 48
+    √ Consultar productos con datos generados 49
+    √ Consultar productos con datos generados 50 (1 ms)
+    √ Consultar productos con datos generados 51
+    √ Consultar productos con datos generados 52
+    √ Consultar productos con datos generados 53
+    √ Consultar productos con datos generados 54
+    √ Consultar productos con datos generados 55 (1 ms)
+    √ Consultar productos con datos generados 56
+    √ Consultar productos con datos generados 57
+    √ Consultar productos con datos generados 58
+    √ Consultar productos con datos generados 59 (1 ms)
+    √ Consultar productos con datos generados 60
+    √ Consultar productos con datos generados 61
+    √ Consultar productos con datos generados 62
+    √ Consultar productos con datos generados 63
+    √ Consultar productos con datos generados 64 (1 ms)
+    √ Consultar productos con datos generados 65
+    √ Consultar productos con datos generados 66
+    √ Consultar productos con datos generados 67
+    √ Consultar productos con datos generados 68 (1 ms)
+    √ Consultar productos con datos generados 69
+    √ Consultar productos con datos generados 70
+    √ Consultar productos con datos generados 71 (1 ms)
+    √ Consultar productos con datos generados 72
+    √ Consultar productos con datos generados 73
+    √ Consultar productos con datos generados 74
+    √ Consultar productos con datos generados 75
+    √ Consultar productos con datos generados 76
+    √ Consultar productos con datos generados 77
+    √ Consultar productos con datos generados 78
+    √ Consultar productos con datos generados 79
+    √ Consultar productos con datos generados 80
+    √ Consultar productos con datos generados 81
+    √ Consultar productos con datos generados 82
+    √ Consultar productos con datos generados 83
+    √ Consultar productos con datos generados 84
+    √ Consultar productos con datos generados 85
+    √ Consultar productos con datos generados 86 (1 ms)
+    √ Consultar productos con datos generados 87
+    √ Consultar productos con datos generados 88
+    √ Consultar productos con datos generados 89
+    √ Consultar productos con datos generados 90
+    √ Consultar productos con datos generados 91 (1 ms)
+    √ Consultar productos con datos generados 92
+    √ Consultar productos con datos generados 93
+    √ Consultar productos con datos generados 94
+    √ Consultar productos con datos generados 95 (1 ms)
+    √ Consultar productos con datos generados 96
+    √ Consultar productos con datos generados 97
+    √ Consultar productos con datos generados 98
+    √ Consultar productos con datos generados 99 (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       100 passed, 100 total
+Snapshots:   0 total
+Time:        0.738 s, estimated 1 s
+Ran all test suites within paths "tests/services/productService.property.test.js".
+Exit code: 0
