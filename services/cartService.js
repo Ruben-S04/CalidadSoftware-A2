@@ -105,3 +105,8 @@ class CartService {
 }
 
 module.exports = CartService;
+
+const cantidadMaxima = 100;
+const cantidadMinima = 1;
+console.log(cantidadDisponible);
+console.log(cantidadSolicitada);
