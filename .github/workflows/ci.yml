@@ -1,0 +1,32 @@
+name: Integracion continua
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+
+    steps:
+      #Descargamos el codigo del repositorio
+      - name: Descargar codigo
+        uses: actions/checkout@v4
+
+      #Configuramos la version de Node.js
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+
+      #Instalamos las dependencias
+      - name: Instalar dependencias
+        run: npm ci
+
+      #Verificamos el codigo con ESLint
+      - name: Ejecutar ESLint
+        run: npm run lint
+
+      #Ejecutamos las pruebas con Jest
+      - name: Ejecutar Jest
+        run: npm test
